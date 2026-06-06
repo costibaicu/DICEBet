@@ -31,5 +31,11 @@ A Windows Forms application built in C# that simulates a sports betting system.
 ## How to run
 
 1. Clone the repository
-2. Open `DICEBet.sln` in Visual Studio
-3. Build and run the solution
+
+2. ## Database Setup
+
+The database file `BD.accdb` is located in `DICEBet/` folder.
+
+After cloning, copy `BD.accdb` to:
+3. Open `DICEBet.sln` in Visual Studio
+4. Build and run the solution
